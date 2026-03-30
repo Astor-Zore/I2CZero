@@ -1,0 +1,16 @@
+bus = "/dev/i2c-1"
+delay_ms = 10
+
+[[ops]]
+type = "w"
+dev = 0x38
+reg = 0x2010
+val = 0xff
+mask = 0x01
+
+[[ops]]
+type = "r"
+dev = 0x38
+reg = 0x20
+val = 0xff00
+mask = 0x0100
